@@ -1,6 +1,6 @@
 # rfq-dip-epics wiki
 
-Note: the following 
+Note: the following pages are not strictly documentation and only follow the steps we took to get things running and working. These may or may not be the "correct" way of doing things.
 
 ## Table of Contents
 
