@@ -123,7 +123,7 @@ DB += testArduino.proto
 $ cd ${EPICS_BASE}/../IOCs/sampleIOC && make -j8
 ```
 
-7. Edit `st.cmd` in `sampleIOC/iocBoot/iocsampleIOC` and add the lines to the specific line number:
+8. Edit `st.cmd` in `sampleIOC/iocBoot/iocsampleIOC` and add the lines to the specific line number:
 * Line 7: `epicsEnvSet("STREAM_PROTOCOL_PATH","$(TOP)/db")`
 * Line 17:
 ```
@@ -137,7 +137,7 @@ asynSetOption("AVR1",-1,"crtscts","N")
 dbLoadRecords("db/testArduino.db","PORT='AVR1'")
 ```
 
-8. Make `st.cmd` executable and run it.
+9. Make `st.cmd` executable and run it.
 ```bash
 $ chmod +x st.cmd
 $ ./st.cmd
