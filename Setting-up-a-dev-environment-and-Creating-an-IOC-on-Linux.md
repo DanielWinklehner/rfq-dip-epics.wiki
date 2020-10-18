@@ -1,7 +1,5 @@
 Tested on Ubuntu 18.04, Kernel 5.4, EPICS Base 3.15.8
 
-An install script can be found in the repo.
-
 ## Prerequisites:
 * GCC > 4.1
 * make > 3.82
