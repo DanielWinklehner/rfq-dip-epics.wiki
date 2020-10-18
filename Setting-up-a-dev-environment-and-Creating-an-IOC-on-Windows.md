@@ -85,7 +85,7 @@ undefine PCRE
 ```
 3. Run make in the `StreamDevice` folder.
 ```bash
-$ cd cd C:\EPICS\support\StreamDevice && make -j8
+$ cd C:\EPICS\support\StreamDevice && make -j8
 ```
 
 ## EPICS IOC
