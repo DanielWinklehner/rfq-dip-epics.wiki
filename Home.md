@@ -6,4 +6,4 @@ Note: the following pages are not strictly documentation and only follow the ste
 
 ### EPICS
 * [Setting up a Dev Environment / Creating an IOC on Linux](https://github.com/DanielWinklehner/rfq-dip-epics/wiki/Setting-up-a-dev-environment-and-Creating-an-IOC-on-Linux)
-* Creating an IOC on Windows
+* [Setting up a Dev Environment / Creating an IOC on Windows](https://github.com/DanielWinklehner/rfq-dip-epics/wiki/Setting-up-a-dev-environment-and-Creating-an-IOC-on-Windows)
