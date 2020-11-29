@@ -10,3 +10,4 @@ Note: the following pages are not strictly documentation and only follow the ste
 
 ### React Automation Studio
 * [Setting up React Automation Studio / Creating New Projects and Linking to EPICS](https://github.com/DanielWinklehner/rfq-dip-epics/wiki/Setting-up-React-Automation-Studio-and-Creating-New-Projects-and-Linking-to-EPICS)
+* [Setting up User Authentication / Creating Custom Components] (https://github.com/DanielWinklehner/rfq-dip-epics/wiki/Setting-up-User-Authentication-Creating-Custom-Components)
