@@ -100,6 +100,10 @@ $ mkdir sampleIOC & cd sampleIOC
 $ makeBaseApp.pl -t example sampleIOC
 $ makeBaseApp.pl -i -t example sampleIOC
 ```
+When prompted which application to boot, just return. Then make the project.
+```bat
+$ cd C:\EPICS\IOCs\sampleIOC && make -j8
+```
 
 3. Create a file in `sampleIOC/configure` called `RELEASE.local` and add the lines:
 ```
@@ -127,19 +131,25 @@ registrar(drvAsynSerialPortRegisterCommands)
 registrar(vxi11RegisterCommands)
 ```
 
-6. Create the relevant Db files in `sampleIOC/sampleIOCApp/Db` folder and edit the Makefile in folder: `vim sampleIOCApp/Db/Makefile` and add the lines:
+6. Make the project again.
+```bat
+$ cd C:\EPICS\IOCs\sampleIOC && make distclean
+$ make -j8
+```
+
+7. Create the relevant Db files in `sampleIOC/sampleIOCApp/Db` folder. Then edit the Makefile in folder: `vim sampleIOCApp/Db/Makefile` and add the lines:
 ```
 DB += testArduino.db
 DB += testArduino.proto
 ```
 (Also comment out any of the predefined DB examples)
 
-7. Make the project.
+8. Make the project.
 ```bat
 $ cd C:\EPICS\IOCs\sampleIOC && make -j8
 ```
 
-8. Edit `st.cmd` in `sampleIOC/iocBoot/iocsampleIOC` and add the lines to the specific line number:
+9. Edit `st.cmd` in `sampleIOC/iocBoot/iocsampleIOC` and add the lines to the specific line number:
 * Line 7: `epicsEnvSet("STREAM_PROTOCOL_PATH","$(TOP)/db")`
 * Line 17:
 ```
@@ -153,7 +163,7 @@ asynSetOption("AVR3",-1,"crtscts","N")
 dbLoadRecords("db/testArduino.db","PORT='AVR3'")
 ```
 
-9. Run the IOC with:
+10. Run the IOC with:
 ```bat
 $ cd C:\EPICS\IOCs\sampleIOC\iocBoot\iocsampleIOC
 $ .\dllPath.bat
