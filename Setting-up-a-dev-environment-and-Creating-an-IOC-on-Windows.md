@@ -88,6 +88,18 @@ undefine PCRE
 $ cd C:\EPICS\support\StreamDevice && make -j8
 ```
 
+## EPICS Modules - Sequencer
+1. First, download the latest stable versions of re2c, then sequencer.
+2. Move the sequencer EPICS module folder into the `C:\EPICS\support` folder.
+3. Create a file in `StreamDevice/configure` called `RELEASE.local` and add the lines:
+```
+EPICS_BASE=C:/EPICS/base-3.15.8
+```
+4. Run make in the `seq-2.2.7` folder.
+```bash
+$ cd C:\EPICS\support\seq-2.2.7 && make -j8
+```
+
 ## EPICS IOC
 1. We will create the EPICS IOC in the `C:\EPICS\IOCs` folder. Create an IOC folder. We will name ours sampleIOC.
 ```bat
