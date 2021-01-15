@@ -134,7 +134,7 @@ sampleIOC_DBD += drvAsynSerialPort.dbd
 sampleIOC_LIBS += stream
 sampleIOC_LIBS += asyn
 ```
-Also 
+Also check lines 55 through 71 to edit information about your sequencer, if necessary.
 
 5. Add these lines to `sampleIOC/sampleIOCApp/src/xxxSupport.dbd`:
 ```
