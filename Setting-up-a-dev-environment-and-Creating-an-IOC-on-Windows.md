@@ -122,6 +122,7 @@ $ cd C:\EPICS\IOCs\sampleIOC && make -j8
 SUPPORT=$(EPICS_BASE)/../support
 ASYN=$(SUPPORT)/asyn
 STREAM=$(SUPPORT)/StreamDevice
+SNCSEQ=$(SUPPORT)/seq-2.7.7
 ```
 
 4. Add these lines to `sampleIOC/sampleIOCApp/src/Makefile`
@@ -133,6 +134,7 @@ sampleIOC_DBD += drvAsynSerialPort.dbd
 sampleIOC_LIBS += stream
 sampleIOC_LIBS += asyn
 ```
+Also 
 
 5. Add these lines to `sampleIOC/sampleIOCApp/src/xxxSupport.dbd`:
 ```
