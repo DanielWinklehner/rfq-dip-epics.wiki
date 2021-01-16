@@ -61,7 +61,7 @@ $ cd asyn
 EPICS_BASE=C:/EPICS/base-3.15.8
 SUPPORT=$(EPICS_BASE)/../support
 undefine IPAC
-undefine SNCSEQ
+SNCSEQ=$(SUPPORT)/seq-2.2.7
 ```
 
 3. Run make in the asyn folder.
